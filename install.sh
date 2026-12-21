@@ -52,7 +52,7 @@ prepare_target() {
     reference="@skills/learning-system/SKILL.md"
     native_commands=""
   fi
-  for skill in learn-mode work-mode learning-system; do
+  for skill in learn-mode work-mode learning-system learning-planner technical-mentor; do
     src="$root/skills/$skill"
     dst="$skills/$skill"
     [[ -f $src/SKILL.md ]] || fail "Missing skill: $src"

@@ -15,3 +15,7 @@ Always read and apply [shared engineering practices](references/shared.md). Then
 - Working Mode: [working guidance](references/working.md).
 
 Switch commands delegate to this system after selecting the mode. This is the single source of shared practices and mode-specific behavior.
+
+## Deliberate mentorship
+
+Ordinary Learning Mode remains useful for ad hoc coding questions. When the user asks to start or resume structured training, use [Learning Planner](../learning-planner/SKILL.md) to establish or recover direction and prepare the next challenge, then [Technical Mentor](../technical-mentor/SKILL.md) to execute and assess it. During coached challenges, apply its progressive-support protocol rather than ordinary question-first exercises. Read their references only when the relevant workflow is active. Do not activate a training track on unrelated coding requests.
